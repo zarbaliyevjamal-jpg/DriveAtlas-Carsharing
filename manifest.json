@@ -1,15 +1,16 @@
 {
+  "id": "/DriveAtlas-Carsharing/",
   "name": "DriveAtlas — каршеринг в Азербайджане",
   "short_name": "DriveAtlas",
   "description": "Сервис каршеринга в Азербайджане",
   "start_url": "./index.html",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffffff",
+  "background_color": "#0f6e78",
   "theme_color": "#0f6e78",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "./icon.png.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
